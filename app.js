@@ -14,12 +14,13 @@ const PALETTE = ["#FF6B6B", "#FFC53D", "#2EC4B6", "#7C5CFF", "#3EA8FF", "#FF5DA2
 
 // ---------- Firebase (compat SDK) ----------
 const firebaseConfig = {
-  apiKey: "AIzaSyBplNBi9BdwcxEtK2DCD187Z3wGq6h0i6Y",
-  authDomain: "expensivetracker1.firebaseapp.com",
-  projectId: "expensivetracker1",
-  storageBucket: "expensivetracker1.firebasestorage.app",
-  messagingSenderId: "588796807783",
-  appId: "1:588796807783:web:9785e80952e1aae0da62c2"
+    apiKey: "AIzaSyBusFgYIcpDX3ejooHcZEPfMRq47iNWMcY",
+    authDomain: "test-949b9.firebaseapp.com",
+    projectId: "test-949b9",
+    storageBucket: "test-949b9.firebasestorage.app",
+    messagingSenderId: "345777077811",
+    appId: "1:345777077811:web:377a2f4b610007c4a0ed46",
+    measurementId: "G-2Q52P7EYDY"
 };
 firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
